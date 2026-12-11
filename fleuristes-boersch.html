@@ -93,6 +93,51 @@ footer h3{color:#fff;font-size:16px;margin-bottom:10px}footer a{color:#c9d4e8;te
 @media(max-width:900px){.g4,.g3,.steps{grid-template-columns:repeat(2,1fr)}footer .wrap{grid-template-columns:1fr 1fr}.search .row,.sim .row{grid-template-columns:1fr}}
 @media(max-width:560px){.g4,.g3,.g2,.steps{grid-template-columns:1fr}footer .wrap{grid-template-columns:1fr}nav.main{margin-left:0}table.cmp th,table.cmp td{padding:10px;font-size:13px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.adslot::after{animation:none}.slide{transition:none}}
+
+/* ===== v4 : photo-first marketplace ===== */
+.listing .cover{height:200px;position:relative;overflow:visible;display:block;padding:0}
+.listing .cover .scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+.listing .cover .scene svg{position:absolute;right:14px;bottom:8px;width:110px;height:110px;stroke:rgba(255,255,255,.92);fill:none;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+.listing .cover .catlabel{position:absolute;left:14px;top:14px;background:rgba(10,25,49,.82);color:#ffe9a8;font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;padding:6px 12px;border-radius:999px;font-family:Arial,sans-serif}
+.logobadge{position:absolute;left:16px;bottom:-26px;width:78px;height:78px;border-radius:50%;background:#fff;border:3px solid #fff;box-shadow:0 10px 24px rgba(10,25,49,.3);display:flex;align-items:center;justify-content:center;overflow:hidden;z-index:3}
+.logobadge img{width:100%;height:100%;object-fit:contain;padding:6px;background:#fff}
+.logobadge .mono{font-family:Georgia,serif;font-weight:900;font-size:26px;color:var(--navy);background:linear-gradient(135deg,#fdf3d0,#f7e3a1);width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+.listing .wb{padding:38px 18px 18px}
+.listing h3.bizname{font-size:23px;line-height:1.2;margin:6px 0 4px}
+.addr{display:flex;gap:7px;align-items:flex-start;color:#333c4e;font-size:15px;margin-top:8px}
+.addr svg{flex:0 0 18px;width:18px;height:18px;stroke:var(--gold);fill:none;stroke-width:2;margin-top:2px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.callbig{flex:1 1 100%;display:flex;align-items:center;justify-content:center;gap:9px;background:var(--navy);color:#fff;font-weight:800;font-size:17px;text-decoration:none;padding:13px 16px;border-radius:14px}
+.callbig svg{width:20px;height:20px;stroke:var(--gold2);fill:none;stroke-width:2}
+.callbig.ph{background:#eef1f6;color:var(--mut);border:1.5px dashed #c3c9d6;font-size:15px}
+.actbtn{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:800;text-decoration:none;padding:11px 10px;border-radius:14px;font-size:15px}
+.actbtn.wa2{background:var(--wa);color:#fff}
+.actbtn.dir{background:#fff;border:2px solid var(--gold);color:var(--navy)}
+.premium-card{border:2.5px solid var(--gold)!important;box-shadow:0 18px 44px rgba(201,162,39,.3)!important;position:relative}
+.ribbon{position:absolute;top:14px;right:-34px;transform:rotate(38deg);background:linear-gradient(135deg,var(--gold),var(--gold2));color:#141a26;font-weight:900;font-size:12px;letter-spacing:1.5px;padding:6px 40px;z-index:4;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.wall{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.wall .adslot{display:flex;flex-direction:column;justify-content:center}
+.wall .adslot .slotvisual{height:120px;border-radius:14px;margin-bottom:14px;position:relative;overflow:hidden}
+.wall .adslot .slotvisual svg{position:absolute;right:10px;bottom:4px;width:84px;height:84px;stroke:rgba(255,255,255,.9);fill:none;stroke-width:1.1}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:#f3efe4;border:1.5px solid var(--line);color:var(--navy);font-weight:700;text-decoration:none;padding:10px 15px;border-radius:999px;font-size:15px}
+.chip:hover{border-color:var(--gold);background:#fdf3d0}
+.chip svg{width:19px;height:19px;stroke:#7a5f10;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.citytoggle{display:inline-flex;background:#eef1f6;border-radius:999px;padding:4px;gap:4px}
+.citytoggle button{border:0;background:transparent;font-weight:800;font-size:15px;padding:9px 20px;border-radius:999px;cursor:pointer;color:var(--mut)}
+.citytoggle button.on{background:var(--navy);color:#fff}
+.bigsearch{font-size:18px;padding:16px 18px;border-radius:14px}
+.bizrow{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:10px;text-decoration:none;color:var(--ink)}
+.bizrow .thumb{flex:0 0 64px;width:64px;height:64px;border-radius:12px;position:relative;overflow:hidden}
+.bizrow .thumb svg{position:absolute;right:4px;bottom:2px;width:38px;height:38px;stroke:rgba(255,255,255,.9);fill:none;stroke-width:1.4}
+.bizrow b{color:var(--navy);font-size:16px}.bizrow span{color:var(--mut);font-size:14px;display:block}
+.catvisual{height:92px;border-radius:14px;margin:-6px -6px 14px;position:relative;overflow:hidden}
+.catvisual svg{position:absolute;right:8px;bottom:2px;width:64px;height:64px;stroke:rgba(255,255,255,.9);fill:none;stroke-width:1.2}
+.sim .row2{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.logodrop{border:2px dashed #cfc8b4;border-radius:12px;padding:14px;text-align:center;background:#fdfbf4}
+.logodrop input{border:0;padding:6px}
+@media(max-width:900px){.wall{grid-template-columns:repeat(2,1fr)}.sim .row2{grid-template-columns:1fr}}
+@media(max-width:560px){.wall{grid-template-columns:1fr}.listing .cover{height:180px}}
 </style></head><body>
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header><div class="nav"><a class="brand" href="index.html"><span class="logo">AG</span><span>AVENIR GUIDE<small>COMMERCES &amp; SERVICES · ALSACE</small></span></a>
@@ -103,30 +148,30 @@ footer h3{color:#fff;font-size:16px;margin-bottom:10px}footer a{color:#c9d4e8;te
 <div class="citylinks"><a href="fleuristes-strasbourg.html">Fleuristes à Strasbourg</a><a href="fleuristes.html">Tous les fleuristes en Alsace</a><a href="ajouter-entreprise.html">Ajouter mon entreprise</a></div>
 </div></section>
 <section><div class="wrap"><div class="prose"><p>Boersch, village viticole au pied du mont Sainte-Odile, vit au rythme de ses commerces de proximité et de ses artisans. Ici, la réputation se construit par le bouche-à-oreille — et aujourd&#x27;hui, ce bouche-à-oreille passe aussi par le téléphone. AVENIR Guide aide les entreprises de Boersch et des villages voisins à être trouvées par les habitants, les nouveaux arrivants et les visiteurs de la Route des Vins. Une fiche claire et complète transforme une simple recherche en visite, en réservation ou en commande.</p><p>Un bouquet dit ce que les mots peinent à exprimer : merci, je t&#x27;aime, bon rétablissement, félicitations. Les fleuristes d&#x27;Alsace composent chaque jour des créations fraîches pour les particuliers, les mariages, les deuils et les entreprises. AVENIR Guide permet aux clients de trouver rapidement un fleuriste près de chez eux, de découvrir son style et de commander par téléphone ou WhatsApp, y compris pour une livraison le jour même. Pour un artisan fleuriste, une fiche Premium présente vos compositions en photos, vos formules mariage et vos abonnements pour commerces et bureaux. C&#x27;est un canal direct vers les clients de votre secteur, sans commission de plateforme de transmission florale. Notre studio peut aussi réaliser vos cartes, vos affiches de saison et vos visuels pour la Saint-Valentin ou la fête des mères. Pendant le lancement, les premiers fleuristes référencés gagnent la première place dans leur ville. Faites fleurir votre activité toute l&#x27;année.</p></div>
-<h2 style="margin-top:30px">Fleuristes à Boersch : les fiches</h2>
+<h2 style="margin-top:30px">Fleuristes à Boersch : les commerces côte à côte</h2>
 <p class="sub">Le guide vient de lancer à Boersch : la première place de cette catégorie est encore libre. Les 20 premières entreprises reçoivent 3 mois Premium offerts.</p>
-<div class="grid g2"><a class="adslot" href="https://wa.me/33682570165?text=Bonjour%20AVENIR%20Guide%2C%20je%20souhaite%20r%C3%A9server%20l%27emplacement%20publicitaire%20%C2%AB%20Fleuristes%20%C3%A0%20Boersch%20%C2%BB%20pour%20mon%20entreprise.%20Pouvez-vous%20me%20donner%20les%20d%C3%A9tails%20de%20l%27offre%20de%20lancement%20%3F" target="_blank" rel="noopener" aria-label="Réserver l'emplacement publicitaire Fleuristes à Boersch sur WhatsApp">
-<p class="ad-eyebrow">Emplacement Premium · Fleuristes à Boersch</p>
-<h3>Cet emplacement attend votre enseigne</h3>
+<div class="wall"><a class="adslot" href="https://wa.me/33682570165?text=Bonjour%20AVENIR%20Guide%2C%20je%20souhaite%20r%C3%A9server%20l%27emplacement%20publicitaire%20%C2%AB%20Fleuristes%20%C3%A0%20Boersch%20%C2%BB%20pour%20mon%20entreprise.%20Pouvez-vous%20me%20donner%20les%20d%C3%A9tails%20de%20l%27offre%20de%20lancement%20%3F" target="_blank" rel="noopener" aria-label="Réserver l'emplacement publicitaire Fleuristes à Boersch sur WhatsApp">
+<span class="slotvisual" style="background:linear-gradient(135deg,#2e5e3a,#4f9e5f 55%,#93d17c);display:block"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M12 5a2.5 2.5 0 0 1 0 5M12 5a2.5 2.5 0 0 0 0 5M9 8a2.5 2.5 0 0 1 5 0M15 8a2.5 2.5 0 0 0-5 0"/><path d="M12 11v9"/><path d="M12 15c-2 0-3.5-1-4-3 2 0 3.5 1 4 3ZM12 17c2 0 3.5-1 4-3-2 0-3.5 1-4 3Z"/></svg></span><p class="ad-eyebrow">Emplacement Premium · Fleuristes à Boersch</p>
+<h3>Votre publicité ici — au milieu de vos concurrents</h3>
 <p>Apparaissez en premier quand vos clients cherchent « fleuristes à boersch ». Fiche complète, photos, horaires et boutons d'appel et WhatsApp.</p>
 <span class="btn">Réserver cet emplacement</span>
-<p style="margin-top:10px;font-size:13px">Offre de lancement : 3 mois Premium offerts aux 20 premières entreprises.</p></a><article class="card listing"><div class="cover">Fleurs &amp; Poésie</div><div class="wb">
+<p style="margin-top:10px;font-size:13px">Offre de lancement : 3 mois Premium offerts aux 20 premières entreprises.</p></a><article class="card listing premium-card"><span class="ribbon">PREMIUM</span><div class="cover"><span class="scene" style="background:linear-gradient(135deg,#2e5e3a,#4f9e5f 55%,#93d17c)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M12 5a2.5 2.5 0 0 1 0 5M12 5a2.5 2.5 0 0 0 0 5M9 8a2.5 2.5 0 0 1 5 0M15 8a2.5 2.5 0 0 0-5 0"/><path d="M12 11v9"/><path d="M12 15c-2 0-3.5-1-4-3 2 0 3.5 1 4 3ZM12 17c2 0 3.5-1 4-3-2 0-3.5 1-4 3Z"/></svg></span><span class="catlabel">Fleuristes</span><span class="logobadge"><span class="mono">FP</span></span></div><div class="wb">
 <span class="tag ex">Exemple — fiche de démonstration</span>
-<h3>Fleurs &amp; Poésie · Boersch</h3>
-<p class="meta">Fleuristes · Boersch</p>
+<h3 class="bizname">Fleurs &amp; Poésie · Boersch</h3>
+<p class="meta">Fleurist<p class="addr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>9 rue des Vosges, 67530 Boersch</span></p><div class="actions"><a class="actbtn wa2" href="https://wa.me/33682570165?text=Bonjour%20AVENIR%20Guide%2C%20je%20souhaite%20une%20fiche%20comme%20cet%20exemple%20pour%20mon%20entreprise." target="_blank" rel="noopener">WhatsApp</a><a class="actbtn dir" href="https://www.google.com/maps/search/?api=1&query=Fleurs%20%26%20Po%C3%A9sie%2C%209%20rue%20des%20Vosges%2C%2067530%20Boersch" target="_blank" rel="noopener">Itinéraire</a></div>es · Boersch</p>
 <p>Bouquets frais, mariages et compositions sur mesure. Livraison locale le jour même.</p>
 <span class="offer">Offre du moment : Livraison offerte dès 35 €</span>
 <p style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap"><a class="btn small wa" href="https://wa.me/33682570165?text=Bonjour%20AVENIR%20Guide%2C%20je%20souhaite%20une%20fiche%20comme%20l%27exemple%20%C2%AB%20Fleurs%20%26%20Po%C3%A9sie%20%C2%BB%20pour%20mon%20entreprise%20%28Fleuristes%20%C3%A0%20Boersch%29." target="_blank" rel="noopener">Je veux la même fiche</a><a class="btn small navy" href="fiche-exemple.html">Voir la fiche complète</a></p>
 </div></article></div>
-<div class="grid g2" style="margin-top:18px"><article class="card listing"><div class="cover">Fleurs &amp; Poésie</div><div class="wb">
+<div class="grid g2" style="margin-top:18px"><article class="card listing premium-card"><span class="ribbon">PREMIUM</span><div class="cover"><span class="scene" style="background:linear-gradient(135deg,#2e5e3a,#4f9e5f 55%,#93d17c)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M12 5a2.5 2.5 0 0 1 0 5M12 5a2.5 2.5 0 0 0 0 5M9 8a2.5 2.5 0 0 1 5 0M15 8a2.5 2.5 0 0 0-5 0"/><path d="M12 11v9"/><path d="M12 15c-2 0-3.5-1-4-3 2 0 3.5 1 4 3ZM12 17c2 0 3.5-1 4-3-2 0-3.5 1-4 3Z"/></svg></span><span class="catlabel">Fleuristes</span><span class="logobadge"><span class="mono">FP</span></span></div><div class="wb">
 <span class="tag ex">Exemple — fiche de démonstration</span>
-<h3>Fleurs &amp; Poésie · Boersch</h3>
-<p class="meta">Fleuristes · Boersch</p>
+<h3 class="bizname">Fleurs &amp; Poésie · Boersch</h3>
+<p class="meta">Fleurist<p class="addr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>9 rue des Vosges, 67530 Boersch</span></p><div class="actions"><a class="actbtn wa2" href="https://wa.me/33682570165?text=Bonjour%20AVENIR%20Guide%2C%20je%20souhaite%20une%20fiche%20comme%20cet%20exemple%20pour%20mon%20entreprise." target="_blank" rel="noopener">WhatsApp</a><a class="actbtn dir" href="https://www.google.com/maps/search/?api=1&query=Fleurs%20%26%20Po%C3%A9sie%2C%209%20rue%20des%20Vosges%2C%2067530%20Boersch" target="_blank" rel="noopener">Itinéraire</a></div>es · Boersch</p>
 <p>Bouquets frais, mariages et compositions sur mesure. Livraison locale le jour même.</p>
 <span class="offer">Offre du moment : Livraison offerte dès 35 €</span>
 <p style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap"><a class="btn small wa" href="https://wa.me/33682570165?text=Bonjour%20AVENIR%20Guide%2C%20je%20souhaite%20une%20fiche%20comme%20l%27exemple%20%C2%AB%20Fleurs%20%26%20Po%C3%A9sie%20%C2%BB%20pour%20mon%20entreprise%20%28Fleuristes%20%C3%A0%20Boersch%29." target="_blank" rel="noopener">Je veux la même fiche</a><a class="btn small navy" href="fiche-exemple.html">Voir la fiche complète</a></p>
 </div></article><a class="adslot" href="https://wa.me/33682570165?text=Bonjour%20AVENIR%20Guide%2C%20je%20souhaite%20r%C3%A9server%20l%27emplacement%20publicitaire%20%C2%AB%20Fleuristes%20%C3%A0%20Boersch%20%C2%BB%20pour%20mon%20entreprise.%20Pouvez-vous%20me%20donner%20les%20d%C3%A9tails%20de%20l%27offre%20de%20lancement%20%3F" target="_blank" rel="noopener" aria-label="Réserver l'emplacement publicitaire Fleuristes à Boersch sur WhatsApp">
-<p class="ad-eyebrow">Emplacement Premium · Fleuristes à Boersch</p>
+<span class="slotvisual" style="background:linear-gradient(135deg,#2e5e3a,#4f9e5f 55%,#93d17c);display:block"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M12 5a2.5 2.5 0 0 1 0 5M12 5a2.5 2.5 0 0 0 0 5M9 8a2.5 2.5 0 0 1 5 0M15 8a2.5 2.5 0 0 0-5 0"/><path d="M12 11v9"/><path d="M12 15c-2 0-3.5-1-4-3 2 0 3.5 1 4 3ZM12 17c2 0 3.5-1 4-3-2 0-3.5 1-4 3Z"/></svg></span><p class="ad-eyebrow">Emplacement Premium · Fleuristes à Boersch</p>
 <h3>Votre publicité ici</h3>
 <p>Apparaissez en premier quand vos clients cherchent « fleuristes à boersch ». Fiche complète, photos, horaires et boutons d'appel et WhatsApp.</p>
 <span class="btn">Réserver cet emplacement</span>
@@ -139,7 +184,7 @@ footer h3{color:#fff;font-size:16px;margin-bottom:10px}footer a{color:#c9d4e8;te
 </main><footer><div class="wrap">
 <div><h3>AVENIR Guide</h3><p>Le guide local des commerces et services en Alsace et en France, par Ahmad Hilal Design.</p><p style="margin-top:10px">67530 Boersch, près de Strasbourg</p></div>
 <div><h3>Explorer</h3><a href="categories.html">Toutes les catégories</a><a href="restaurants-strasbourg.html">Restaurants à Strasbourg</a><a href="restaurants-boersch.html">Restaurants à Boersch</a><a href="garages-strasbourg.html">Garages à Strasbourg</a><a href="salons-beaute-boersch.html">Salons de beauté à Boersch</a></div>
-<div><h3>Entreprises</h3><a href="ajouter-entreprise.html">Ajoutez votre entreprise</a><a href="fiche-exemple.html">Voir une fiche exemple</a><a href="https://wa.me/33682570165?text=Bonjour%20AVENIR%20Guide%2C%20je%20souhaite%20r%C3%A9f%C3%A9rencer%20mon%20entreprise%20gratuitement." target="_blank" rel="noopener">WhatsApp : +33 6 82 57 01 65</a><a href="mailto:contact@ahmadhilal-design.fr">contact@ahmadhilal-design.fr</a></div>
+<div><h3>Entreprises</h3><a href="ajouter-entreprise.html">Ajoutez votre entreprise</a><a href="fiche-exemple.html">Voir une fiche exemple</a><a href="https://wa.me/33682570165?text=Bonjour%20AVENIR%20Guide%2C%20je%20souhaite%20r%C3%A9f%C3%A9rencer%20mon%20entreprise%20gratuitement." target="_blank" rel="noopener">WhatsApp</a><a href="mailto:contact@ahmadhilal-design.fr">contact@ahmadhilal-design.fr</a></div>
 <div><h3>Le réseau Ahmad Hilal Design</h3><a href="https://www.ahmadhilal-design.fr">Ahmad Hilal Design — Studio</a><a href="https://logo.ahmadhilal-design.fr">LOGOMAKER — Logo en ligne 19 €</a><a href="https://cv.ahmadhilal-design.fr">AVENIR CV — CV en ligne 4,99 €</a><a href="index.html">AVENIR Guide</a></div>
 </div><div class="foot-bot"><span>© 2026 AVENIR Guide — Ahmad Hilal Design</span><span><a href="mentions-legales.html" style="display:inline">Mentions légales</a> · <a href="confidentialite.html" style="display:inline">Confidentialité</a> · <a href="cgv.html" style="display:inline">CGV annonceurs</a></span></div></footer>
 <a class="wa-float" href="https://wa.me/33682570165?text=Bonjour%20AVENIR%20Guide%2C%20je%20souhaite%20r%C3%A9f%C3%A9rencer%20mon%20entreprise%20gratuitement." target="_blank" rel="noopener" aria-label="Nous contacter sur WhatsApp">WhatsApp</a>
