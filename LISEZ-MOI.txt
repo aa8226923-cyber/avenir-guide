@@ -1,0 +1,54 @@
+AVENIR GUIDE v3 — Guide d'installation (à faire avec Muse, étape par étape)
+===========================================================================
+
+CONTENU DU ZIP (65 fichiers, aucun dossier d'images — tout est en un seul envoi)
+- index.html                  : page d'accueil (hero vendeur, exemples animés, simulateur)
+- categories.html             : les 18 catégories
+- ajouter-entreprise.html     : page de vente (formules, FAQ, formulaire WhatsApp)
+- fiche-exemple.html          : démonstration d'une fiche Premium
+- 18 pages catégories         : restaurants.html, garages.html, etc.
+- 36 pages catégorie × ville  : restaurants-strasbourg.html, garages-boersch.html, etc.
+- mentions-legales.html / confidentialite.html / cgv.html / 404.html
+- robots.txt / sitemap.xml
+
+ÉTAPES D'INSTALLATION
+1. Sur GitHub (compte aa8226923-cyber) : bouton + → New repository.
+   Nom : avenir-guide — Public — SANS README. Create repository.
+2. Add file → Upload files → sélectionner TOUS les fichiers du zip décompressé
+   (65 fichiers en une seule fois). Message de commit : « AVENIR Guide v3 ».
+   Commit changes.
+3. Settings → Pages → Source : Deploy from a branch → main / (root) → Save.
+   Le site de prévisualisation sera : https://aa8226923-cyber.github.io/avenir-guide/
+4. Vérifier la prévisualisation avec Muse (page d'accueil, une catégorie,
+   une page ville, le simulateur, les boutons WhatsApp).
+5. Seulement après validation : brancher le domaine guide.ahmadhilal-design.fr
+   a. Dans le dépôt : Add file → Create new file → nom : CNAME
+      contenu (une seule ligne) : guide.ahmadhilal-design.fr
+      Commit : « domain ».
+   b. Chez OVH : Web Cloud → Noms de domaine → ahmadhilal-design.fr →
+      Zone DNS → Ajouter une entrée → Type CNAME → Sous-domaine : guide
+      → Cible : aa8226923-cyber.github.io.
+      (Ne pas toucher aux lignes www, logo, cv ni aux lignes e-mail MX/SPF.)
+   c. Attendre la propagation (minutes à 1 h), puis GitHub Settings → Pages :
+      activer « Enforce HTTPS » dès qu'il devient disponible.
+6. Mettre à jour les liens « AVENIR Guide » des 3 autres sites
+   (site principal, LOGOMAKER, AVENIR CV) vers https://guide.ahmadhilal-design.fr/
+   — Muse préparera les fichiers de mise à jour.
+7. Google Search Console : ajouter la propriété guide.ahmadhilal-design.fr
+   et envoyer le sitemap.xml.
+
+RÉGLAGES MODIFIABLES (demander à Muse, ou modifier puis ré-uploader le fichier)
+- Offre de lancement : « 3 mois Premium offerts aux 20 premières entreprises »
+  (texte présent sur la page d'accueil, la page de vente et les pages catégories).
+- Prix Premium / Partenaire : volontairement affichés « Tarif de lancement —
+  devis gratuit » tant qu'Ahmad n'a pas fixé les prix définitifs.
+- Médiateur de la consommation : placeholder dans cgv.html (article 10),
+  à compléter après l'abonnement CM2C (même démarche que LOGOMAKER / AVENIR CV).
+
+RAPPELS
+- Ne jamais supprimer le fichier CNAME du dépôt une fois le domaine branché.
+- Les fiches marquées « Exemple » sont fictives ; les remplacer au fur et à
+  mesure par les vraies entreprises (demander à Muse, une fiche = un petit
+  bloc HTML à insérer dans la page catégorie + ville).
+- Rollback : retirer le CNAME du dépôt et la ligne « guide » chez OVH
+  ramène à la prévisualisation github.io, sans toucher aux autres sites.

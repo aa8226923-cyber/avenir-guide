@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://guide.ahmadhilal-design.fr/sitemap.xml
