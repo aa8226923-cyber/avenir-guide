@@ -1,32 +1,16 @@
-AVENIR Guide v4 — Guide d'installation
-=======================================
+AVENIR Guide v5 — modèle magazine (2026-12-11)
 
-Ce paquet contient la version 4 du guide : recherche simple, fiches
-"photo d'abord" (visuel du métier, logo, nom, adresse, téléphone),
-commerces présentés côte à côte entre concurrents, et simulateur
-avec envoi du logo.
+Ce qui change :
+- Espaces publicitaires par taille : Texte / Quart de page / Demi-page / Pleine page.
+- Abonnement trimestriel, renouvelable. Aucun espace gratuit.
+- Page d'accueil : section « Un magazine des commerces de votre ville » + campagne 10 000 flyers.
+- CGV annonceurs mises à jour (trimestre, tailles).
+- Pages métier prêtes pour 30-50 commerces (bouton « Afficher plus »).
 
-ÉTAPES D'UPLOAD (dépôt GitHub : avenir-guide)
-----------------------------------------------
-1. Décompressez avenir-guide-v4.zip.
-2. Ouvrez le dépôt GitHub "avenir-guide" → Add file → Upload files.
-3. Sélectionnez d'abord tous les fichiers HTML + robots.txt +
-   sitemap.xml (62 fichiers), message de commit : "AVENIR Guide v4",
-   puis Commit changes.
-4. Ensuite, ouvrez l'URL d'upload du dossier assets :
-   https://github.com/aa8226923-cyber/avenir-guide/upload/main/assets
-   (si le dossier n'existe pas encore, GitHub le créera), sélectionnez
-   logo-ah.png, message : "assets v4", Commit changes.
-   IMPORTANT : vérifiez que le chemin affiché en haut de la page
-   d'upload se termine bien par /assets avant de valider.
-5. Ne supprimez pas le fichier CNAME existant dans le dépôt.
-6. Attendez ~1 minute, puis vérifiez https://guide.ahmadhilal-design.fr/
+Mise en ligne :
+1. Ouvrir le dépôt GitHub « avenir-guide » → Add file → Upload files.
+2. Déposer tous les fichiers de ce dossier (pages .html, dossier assets, CNAME, robots.txt, sitemap.xml).
+3. Message de commit : AVENIR Guide v5
+4. Attendre 1-2 minutes, puis ouvrir https://guide.ahmadhilal-design.fr/ajouter-entreprise.html
 
-NOTES
------
-- Le fichier CNAME n'est pas dans ce zip : celui déjà présent dans
-  le dépôt (guide.ahmadhilal-design.fr) reste valable.
-- Les prix Premium / Partenaire restent "Tarif de lancement — devis
-  gratuit" en attendant la décision d'Ahmad.
-- Les fiches exemples sont marquées "Exemple — fiche de
-  démonstration" et n'affichent aucun faux numéro de téléphone.
+Les prix ne sont pas encore affichés : ils seront ajoutés après la décision d'Ahmad.
