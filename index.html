@@ -222,7 +222,7 @@ html[dir="rtl"] .bizrow .thumb svg{right:auto;left:4px}
 html[dir="rtl"] .sizepack ul{padding-left:0;padding-right:18px}
 html[dir="rtl"] .legal{direction:ltr;text-align:left}
 html[dir="rtl"] .legal-banner{direction:rtl;text-align:right}
-</style></head><body data-meta="index">
+</style><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a1931"><link rel="apple-touch-icon" href="icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="AVENIR Guide"></head><body data-meta="index">
 <a class="skip" data-i18n="skip" href="#contenu">Aller au contenu</a>
 <header><div class="nav"><a class="brand" href="index.html"><span class="logo">AG</span><span>AVENIR GUIDE<small data-i18n="brand.small">COMMERCES &amp; SERVICES · ALSACE</small><small class="brandby" data-i18n="brand.by">PAR AHMAD HILAL DESIGN</small></span></a>
 <nav aria-label="Navigation principale" class="main" data-i18n-aria="aria.nav"><a aria-current="page" data-i18n="nav.home" href="index.html">Accueil</a><a data-i18n="nav.cats" href="categories.html">Catégories</a><a data-i18n="nav.add" href="ajouter-entreprise.html">Ajoutez votre entreprise</a><a data-i18n="nav.example" href="fiche-exemple.html">Fiche exemple</a></nav><span aria-label="Langue" class="lang-pills" data-i18n-aria="lang.aria" id="langPills" role="group"><button aria-pressed="true" class="lang-pill" data-langbtn="fr" type="button">FR</button><button aria-pressed="false" class="lang-pill" data-langbtn="en" type="button">EN</button><button aria-pressed="false" class="lang-pill" data-langbtn="ar" type="button">AR</button></span></div></header>
@@ -555,4 +555,84 @@ simInit('sim1');simInit('sim2');
 <div><h3 data-i18n="foot.network">Le réseau Ahmad Hilal Design</h3><a data-i18n="foot.studio" href="https://www.ahmadhilal-design.fr">Ahmad Hilal Design — Studio</a><a data-i18n="foot.logo" href="https://logo.ahmadhilal-design.fr">LOGOMAKER — Logo en ligne 19 €</a><a data-i18n="foot.cv" href="https://cv.ahmadhilal-design.fr">AVENIR CV — CV en ligne 4,99 €</a><a href="index.html">AVENIR Guide</a><a href="https://voyages.ahmadhilal-design.fr">AVENIR Voyages</a><a href="https://lubana.ahmadhilal-design.fr">Lubana Maleel</a><a href="https://farah.ahmadhilal-design.fr">Farah Ahmad Hilal</a></div>
 </div><div class="foot-bot"><span>© 2026 AVENIR Guide — Ahmad Hilal Design</span><span><a data-i18n="legal.h1.legal" href="mentions-legales.html" style="display:inline">Mentions légales</a> · <a data-i18n="foot.privacy" href="confidentialite.html" style="display:inline">Confidentialité</a> · <a data-i18n="foot.cgv" href="cgv.html" style="display:inline">CGV annonceurs</a></span></div></footer>
 <a aria-label="Nous contacter sur WhatsApp" class="wa-float" data-i18n-aria="aria.waContact" data-wa="wa.reserve" href="https://wa.me/__WA__?text=Bonjour%20AVENIR%20Guide%2C%20je%20souhaite%20r%C3%A9server%20mon%20espace%20publicitaire." rel="noopener" target="_blank">WhatsApp</a>
-<script>(function(){var c=[51,51,54,56,50,53,55,48,49,54,53];function n(){return c.map(function(x){return String.fromCharCode(x)}).join('')}document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a'):null;if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('__WA__')>-1){e.preventDefault();window.open(h.replace('__WA__',n()),'_blank','noopener');}},true);})();</script></body></html>
+<script>(function(){var c=[51,51,54,56,50,53,55,48,49,54,53];function n(){return c.map(function(x){return String.fromCharCode(x)}).join('')}document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a'):null;if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('__WA__')>-1){e.preventDefault();window.open(h.replace('__WA__',n()),'_blank','noopener');}},true);})();</script>
+<!-- PWA installable -->
+<style>
+#pwaInstallBtn{position:fixed;left:18px;bottom:18px;z-index:59;display:none;background:#0a1931;color:#e8c766;border:1px solid #c9a227;font:700 15px/1.2 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;padding:13px 20px;border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.3);cursor:pointer}
+#pwaInstallBtn:hover{filter:brightness(1.15)}
+#pwaIosTip{position:fixed;left:18px;bottom:76px;z-index:59;display:none;max-width:min(320px,calc(100vw - 36px));background:#0a1931;color:#fff;border:1px solid #c9a227;border-radius:14px;padding:14px 38px 14px 16px;box-shadow:0 12px 40px rgba(0,0,0,.35);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+#pwaIosTip button{position:absolute;top:6px;inset-inline-end:8px;background:none;border:0;color:#e8c766;font-size:20px;line-height:1;cursor:pointer;padding:4px}
+@media(max-width:480px){#pwaInstallBtn{left:12px;bottom:12px;padding:12px 16px;font-size:14px}#pwaIosTip{left:12px;bottom:68px}}
+</style>
+<button type="button" id="pwaInstallBtn" aria-label="Installer l’application">⬇ Installer l’application</button>
+<div id="pwaIosTip" role="dialog" aria-live="polite"><span id="pwaIosTipText"></span><button type="button" id="pwaIosTipClose" aria-label="×">×</button></div>
+<script>
+(function(){
+  var T={"fr": ["Installer l’application", "Pour installer : touchez Partager, puis « Sur l’écran d’accueil »."], "en": ["Install the app", "To install: tap Share, then “Add to Home Screen”."], "ar": ["نزّل التطبيق", "للتثبيت: اضغط زر المشاركة، ثم «إضافة إلى الشاشة الرئيسية»."]};
+  var LSKEYS=["ahd_lang"];
+  var btn=document.getElementById('pwaInstallBtn');
+  var tip=document.getElementById('pwaIosTip');
+  var tipText=document.getElementById('pwaIosTipText');
+  var deferredPrompt=null;
+  function lang(){
+    try{
+      var q=new URLSearchParams(location.search).get('lang');
+      if(q&&T[q])return q;
+      for(var i=0;i<LSKEYS.length;i++){var s=localStorage.getItem(LSKEYS[i]);if(s&&T[s])return s;}
+    }catch(e){}
+    var h=(document.documentElement.lang||'').slice(0,2).toLowerCase();
+    if(T[h])return h;
+    var n=(navigator.language||'fr').slice(0,2).toLowerCase();
+    return T[n]?n:'fr';
+  }
+  function applyText(){
+    var l=lang(),t=T[l];
+    btn.textContent='⬇ '+t[0];
+    btn.setAttribute('aria-label',t[0]);
+    btn.dir=(l==='ar')?'rtl':'ltr';
+    tipText.textContent=t[1];
+    tip.dir=(l==='ar')?'rtl':'ltr';
+  }
+  function isStandalone(){
+    return window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone===true;
+  }
+  function isIos(){
+    return /iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  }
+  applyText();
+  document.addEventListener('click',function(){setTimeout(applyText,60);},true);
+  document.addEventListener('change',function(){setTimeout(applyText,60);},true);
+  if(window.MutationObserver){new MutationObserver(applyText).observe(document.documentElement,{attributes:true,attributeFilter:['lang','dir']});}
+  if(!isStandalone()&&isIos()){btn.style.display='block';}
+  window.addEventListener('beforeinstallprompt',function(e){
+    e.preventDefault();
+    deferredPrompt=e;
+    if(!isStandalone())btn.style.display='block';
+  });
+  btn.addEventListener('click',function(){
+    applyText();
+    if(deferredPrompt){
+      deferredPrompt.prompt();
+      deferredPrompt.userChoice.then(function(){
+        deferredPrompt=null;
+        btn.style.display='none';
+      });
+    }else{
+      tip.style.display=(tip.style.display==='block')?'none':'block';
+    }
+  });
+  document.getElementById('pwaIosTipClose').addEventListener('click',function(){tip.style.display='none';});
+  window.addEventListener('appinstalled',function(){
+    deferredPrompt=null;
+    btn.style.display='none';
+    tip.style.display='none';
+  });
+  if('serviceWorker' in navigator){
+    window.addEventListener('load',function(){
+      navigator.serviceWorker.register('sw.js').catch(function(){});
+    });
+  }
+})();
+</script>
+<!-- /PWA installable -->
+</body></html>
