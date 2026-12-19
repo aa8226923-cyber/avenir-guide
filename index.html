@@ -222,7 +222,40 @@ html[dir="rtl"] .bizrow .thumb svg{right:auto;left:4px}
 html[dir="rtl"] .sizepack ul{padding-left:0;padding-right:18px}
 html[dir="rtl"] .legal{direction:ltr;text-align:left}
 html[dir="rtl"] .legal-banner{direction:rtl;text-align:right}
-.logobox{flex:none;display:flex;flex-direction:column;align-items:center;gap:2px}.logobox .ahlogo{width:64px;height:46px;border:2px solid var(--gold);border-radius:12px;overflow:hidden;background:#fff;display:grid;place-items:center}.logobox .ahlogo img{width:100%;height:100%;object-fit:contain;display:block}.frc{font-size:9.5px;font-weight:700;color:var(--gold2);white-space:nowrap;line-height:1.2}@media(max-width:640px){.logobox .ahlogo{width:54px;height:39px}}</style><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a1931"><link rel="apple-touch-icon" href="icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="AVENIR Guide"></head><body data-meta="index">
+.logobox{flex:none;display:flex;flex-direction:column;align-items:center;gap:2px}.logobox .ahlogo{width:64px;height:46px;border:2px solid var(--gold);border-radius:12px;overflow:hidden;background:#fff;display:grid;place-items:center}.logobox .ahlogo img{width:100%;height:100%;object-fit:contain;display:block}.frc{font-size:9.5px;font-weight:700;color:var(--gold2);white-space:nowrap;line-height:1.2}@media(max-width:640px){.logobox .ahlogo{width:54px;height:39px}}</style><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a1931"><link rel="apple-touch-icon" href="icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="AVENIR Guide"><style id="ahd-siterail-style">
+/* Ahmad Hilal Design — golden network side rail (same as Damascus / Saudi) */
+.siterail{position:fixed;left:10px;top:50%;transform:translateY(-50%);z-index:40;width:168px;max-height:94vh;overflow-y:auto;scrollbar-width:none;background:rgba(46,10,18,.96);border:1.5px solid #d4af37;border-radius:18px;padding:12px 10px;box-shadow:0 14px 34px rgba(0,0,0,.35);transition:opacity .25s ease,transform .25s ease;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.siterail::-webkit-scrollbar{display:none}
+.siterail h3{color:#f0d98c;font-size:13px;text-align:center;margin:0 0 10px;line-height:1.4}
+.siterail a{display:flex;align-items:center;gap:9px;color:#fdf3df;padding:6px 8px;border-radius:12px;font-size:13px;font-weight:700;line-height:1.35;text-decoration:none}
+.siterail a:hover{background:rgba(212,175,55,.18);color:#fff}
+.siterail a.on{background:rgba(212,175,55,.32);color:#fff;box-shadow:inset 0 0 0 1px #d4af37}
+.siterail a.on .ric{background:#5b1020;color:#f0d98c;box-shadow:inset 0 0 0 1.5px #f0d98c}
+.siterail .ric{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(180deg,#f0d98c,#d4af37);color:#5b1020;font-size:12px;font-weight:900;direction:ltr}
+.rail-toggle{position:absolute;top:-14px;inset-inline-end:-10px;width:28px;height:28px;border-radius:50%;border:1.5px solid #d4af37;background:#5b1020;color:#f0d98c;cursor:pointer;font-weight:900;line-height:1;z-index:2}
+body.rail-collapsed .siterail{width:58px;padding:12px 8px}
+body.rail-collapsed .siterail h3,body.rail-collapsed .siterail .rlab{display:none}
+body.rail-collapsed .siterail a{justify-content:center;padding:6px 2px}
+@media(max-width:1240px){.siterail{width:60px;padding:12px 8px}.siterail h3,.siterail .rlab{display:none}.siterail a{justify-content:center;padding:6px 2px}}
+@media(max-width:700px){body{padding-left:62px;transition:padding-left .25s ease}body.rail-collapsed{padding-left:16px}.siterail{left:6px;width:50px;padding:10px 5px;border-radius:16px}.siterail .ric{width:32px;height:32px;font-size:11px}.siterail a{padding:5px 1px}body.rail-collapsed .siterail{width:50px;padding:10px 5px;transform:translateY(-50%) translateX(-82%)}}
+</style>
+</head><body data-meta="index">
+<!-- Ahmad Hilal Design — golden network side rail -->
+<nav class="siterail" id="siteRail" aria-label="Ahmad Hilal Design network">
+<button class="rail-toggle" type="button" onclick="document.body.classList.toggle('rail-collapsed')" aria-label="Réduire / ouvrir">‹›</button>
+<h3 data-r="title">Notre réseau</h3>
+<a href="https://www.ahmadhilal-design.fr/" target="_blank" rel="noopener" title="Ahmad Hilal Design" aria-label="Site design principal"><span class="ric">AH</span><span class="rlab" data-r="main">Site design principal</span></a>
+<a href="https://guide.ahmadhilal-design.fr/" target="_blank" rel="noopener" title="AVENIR Guide" aria-label="Guide des commerces" class="on" aria-current="page"><span class="ric">G</span><span class="rlab" data-r="guide">Guide des commerces</span></a>
+<a href="https://logo.ahmadhilal-design.fr/" target="_blank" rel="noopener" title="LOGOMAKER" aria-label="Créateur de logos"><span class="ric">L</span><span class="rlab" data-r="logo">Créateur de logos</span></a>
+<a href="https://cv.ahmadhilal-design.fr/" target="_blank" rel="noopener" title="AVENIR CV" aria-label="Créateur de CV"><span class="ric">CV</span><span class="rlab" data-r="cv">Créateur de CV</span></a>
+<a href="https://voyages.ahmadhilal-design.fr/" target="_blank" rel="noopener" title="AVENIR Voyages" aria-label="Comparateur voyages"><span class="ric">✈</span><span class="rlab" data-r="voyages">Comparateur voyages</span></a>
+<a href="https://lubana.ahmadhilal-design.fr/" target="_blank" rel="noopener" title="Lubana Maleel Invitations" aria-label="Invitations Lubana"><span class="ric">LM</span><span class="rlab" data-r="lubana">Invitations Lubana</span></a>
+<a href="https://farah.ahmadhilal-design.fr/" target="_blank" rel="noopener" title="Farah Ahmad Hilal Certificates" aria-label="Certificats Farah"><span class="ric">F</span><span class="rlab" data-r="farah">Certificats Farah</span></a>
+<a href="https://damascus.ahmadhilal-design.fr/" target="_blank" rel="noopener" title="Lubana Maleel | Damascus Classifieds" aria-label="Annonces Damas"><span class="ric">D</span><span class="rlab" data-r="damascus">Annonces Damas</span></a>
+<a href="https://jana.ahmadhilal-design.fr/" target="_blank" rel="noopener" title="Atelier Jana Hilal" aria-label="Atelier Jana"><span class="ric">J</span><span class="rlab" data-r="jana">Atelier Jana</span></a>
+<a href="https://saudi.ahmadhilal-design.fr/" target="_blank" rel="noopener" title="Saudi Services Guide" aria-label="Guide saoudien"><span class="ric">S</span><span class="rlab" data-r="saudi">Guide saoudien</span></a>
+</nav>
+
 <a class="skip" data-i18n="skip" href="#contenu">Aller au contenu</a>
 <header><div class="nav"><div class="logobox"><div class="ahlogo"><img src="logo.webp" alt="Ahmad Hilal Design"></div><div class="frc" data-i18n="brand.frc">🇫🇷 Entreprise française</div></div><a class="brand" href="index.html"><span>AVENIR GUIDE<small data-i18n="brand.small">COMMERCES &amp; SERVICES · ALSACE</small><small class="brandby" data-i18n="brand.by">PAR AHMAD HILAL DESIGN</small></span></a>
 <nav aria-label="Navigation principale" class="main" data-i18n-aria="aria.nav"><a aria-current="page" data-i18n="nav.home" href="index.html">Accueil</a><a data-i18n="nav.cats" href="categories.html">Catégories</a><a data-i18n="nav.add" href="ajouter-entreprise.html">Ajoutez votre entreprise</a><a data-i18n="nav.example" href="fiche-exemple.html">Fiche exemple</a></nav><span aria-label="Langue" class="lang-pills" data-i18n-aria="lang.aria" id="langPills" role="group"><button aria-pressed="true" class="lang-pill" data-langbtn="fr" type="button">FR</button><button aria-pressed="false" class="lang-pill" data-langbtn="en" type="button">EN</button><button aria-pressed="false" class="lang-pill" data-langbtn="ar" type="button">AR</button></span></div></header>
@@ -635,4 +668,27 @@ simInit('sim1');simInit('sim2');
 })();
 </script>
 <!-- /PWA installable -->
+<script>
+/* Ahmad Hilal Design — side rail labels follow page language */
+(function(){
+var R={"fr": {"title": "Notre réseau", "main": "Site design principal", "guide": "Guide des commerces", "logo": "Créateur de logos", "cv": "Créateur de CV", "voyages": "Comparateur voyages", "lubana": "Invitations Lubana", "farah": "Certificats Farah", "damascus": "Annonces Damas", "jana": "Atelier Jana", "saudi": "Guide saoudien", "toggle": "Réduire / ouvrir"}, "en": {"title": "Our network", "main": "Main design site", "guide": "Shop guide", "logo": "Logo maker", "cv": "CV maker", "voyages": "Travel comparison", "lubana": "Lubana invitations", "farah": "Farah certificates", "damascus": "Damascus classifieds", "jana": "Jana atelier", "saudi": "Saudi guide", "toggle": "Collapse / expand"}, "ar": {"title": "مواقع شبكتنا", "main": "التصميم الرئيسي", "guide": "دليل المحلات", "logo": "صانع الشعارات", "cv": "السيرة الذاتية", "voyages": "مقارنة الرحلات", "lubana": "دعوات لوبانا", "farah": "شهادات فرح", "damascus": "إعلانات دمشق", "jana": "مرسم جنى", "saudi": "دليل السعودية", "toggle": "طي / فتح"}, "es": {"title": "Nuestra red", "main": "Sitio principal de diseño", "guide": "Guía de tiendas", "logo": "Creador de logos", "cv": "Creador de CV", "voyages": "Comparador de viajes", "lubana": "Invitaciones Lubana", "farah": "Certificados Farah", "damascus": "Anuncios Damasco", "jana": "Taller Jana", "saudi": "Guía saudí", "toggle": "Contraer / expandir"}, "pt": {"title": "Nossa rede", "main": "Site principal de design", "guide": "Guia de lojas", "logo": "Criador de logótipos", "cv": "Criador de CV", "voyages": "Comparador de viagens", "lubana": "Convites Lubana", "farah": "Certificados Farah", "damascus": "Anúncios Damasco", "jana": "Ateliê Jana", "saudi": "Guia saudita", "toggle": "Recolher / expandir"}, "de": {"title": "Unser Netzwerk", "main": "Haupt-Designseite", "guide": "Geschäftsverzeichnis", "logo": "Logo-Ersteller", "cv": "Lebenslauf-Ersteller", "voyages": "Reisevergleich", "lubana": "Lubana Einladungen", "farah": "Farah Zertifikate", "damascus": "Kleinanzeigen Damaskus", "jana": "Jana Atelier", "saudi": "Saudi-Guide", "toggle": "Einklappen / öffnen"}, "it": {"title": "La nostra rete", "main": "Sito design principale", "guide": "Guida negozi", "logo": "Creatore di loghi", "cv": "Creatore CV", "voyages": "Confronto viaggi", "lubana": "Inviti Lubana", "farah": "Certificati Farah", "damascus": "Annunci Damasco", "jana": "Atelier Jana", "saudi": "Guida saudita", "toggle": "Comprimi / espandi"}, "nl": {"title": "Ons netwerk", "main": "Hoofdontwerpsite", "guide": "Winkelsgids", "logo": "Logomaker", "cv": "CV-maker", "voyages": "Reisvergelijker", "lubana": "Lubana uitnodigingen", "farah": "Farah certificaten", "damascus": "Advertenties Damascus", "jana": "Jana atelier", "saudi": "Saudi-gids", "toggle": "Inklappen / uitklappen"}, "tr": {"title": "Ağımız", "main": "Ana tasarım sitesi", "guide": "Mağaza rehberi", "logo": "Logo yapıcı", "cv": "CV yapıcı", "voyages": "Seyahat karşılaştırma", "lubana": "Lubana davetiyeleri", "farah": "Farah sertifikaları", "damascus": "Şam ilanları", "jana": "Jana atölyesi", "saudi": "Suudi rehberi", "toggle": "Daralt / genişlet"}, "ru": {"title": "Наша сеть", "main": "Главный сайт дизайна", "guide": "Гид магазинов", "logo": "Создатель логотипов", "cv": "Создатель резюме", "voyages": "Сравнение поездок", "lubana": "Приглашения Lubana", "farah": "Сертификаты Farah", "damascus": "Объявления Дамаска", "jana": "Мастерская Jana", "saudi": "Гид Саудовской Аравии", "toggle": "Свернуть / развернуть"}};
+function cur(){
+  try{var q=new URLSearchParams(location.search).get("lang");if(q&&R[q])return q;}catch(e){}
+  var h=(document.documentElement.lang||"").slice(0,2);if(h&&R[h]&&h!=="fr")return h;
+  try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&/lang/i.test(k)){var v=localStorage.getItem(k);if(v&&R[v])return v;}}}catch(e){}
+  if(h&&R[h])return h;
+  return "fr";
+}
+function upd(){
+  var t=R[cur()]||R.fr;
+  document.querySelectorAll("#siteRail [data-r]").forEach(function(e){if(t[e.dataset.r])e.textContent=t[e.dataset.r];});
+  document.querySelectorAll("#siteRail a").forEach(function(a){var l=a.querySelector("[data-r]");if(l&&t[l.dataset.r])a.setAttribute("aria-label",t[l.dataset.r]);});
+  var b=document.querySelector("#siteRail .rail-toggle");if(b&&t.toggle)b.setAttribute("aria-label",t.toggle);
+}
+document.addEventListener("click",function(){setTimeout(upd,60);});
+document.addEventListener("change",function(){setTimeout(upd,60);});
+if(window.MutationObserver){new MutationObserver(function(){setTimeout(upd,30);}).observe(document.documentElement,{attributes:true,attributeFilter:["lang","dir"]});}
+upd();setTimeout(upd,400);
+})();
+</script>
 </body></html>
