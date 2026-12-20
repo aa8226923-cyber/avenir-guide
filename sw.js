@@ -1,4 +1,4 @@
-const CACHE='avenir-guide-pwa-v5';
+const CACHE='avenir-guide-pwa-v6';
 const APP_SHELL=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./logo.webp'];
 self.addEventListener('install',function(e){
   e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(APP_SHELL);}).then(function(){return self.skipWaiting();}));
@@ -12,6 +12,7 @@ self.addEventListener('fetch',function(e){
   if(e.request.method!=='GET')return;
   var url=new URL(e.request.url);
   if(url.origin!==self.location.origin)return;
+  if(url.pathname.endsWith('/hero.mp4'))return;
   if(e.request.mode==='navigate'){
     e.respondWith(fetch(e.request).then(function(res){
       var copy=res.clone();
