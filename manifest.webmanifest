@@ -1,7 +1,7 @@
 {
-  "name": "AVENIR Guide",
+  "name": "AVENIR Guide | Ahmad Hilal Design",
   "short_name": "AVENIR Guide",
-  "description": "AVENIR Guide, le guide local des commerces et services en Alsace : restaurants, boutiques, garages, beauté, tech.",
+  "description": "Le guide local des commerces et services en Alsace.",
   "lang": "fr",
   "dir": "ltr",
   "start_url": "./",
@@ -10,10 +10,6 @@
   "orientation": "any",
   "background_color": "#f7f5ef",
   "theme_color": "#0a1931",
-  "categories": [
-    "business",
-    "shopping"
-  ],
   "icons": [
     {
       "src": "icon-192.png",
