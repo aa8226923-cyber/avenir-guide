@@ -632,4 +632,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://guide.ahmadhilal-design.fr/vente-mobiles-obernai.html"/>
     <lastmod>2026-12-12</lastmod>
   </url>
+  <url>
+    <loc>https://guide.ahmadhilal-design.fr/pharmacie-de-garde.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://guide.ahmadhilal-design.fr/pharmacie-de-garde.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guide.ahmadhilal-design.fr/pharmacie-de-garde.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://guide.ahmadhilal-design.fr/pharmacie-de-garde.html?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guide.ahmadhilal-design.fr/pharmacie-de-garde.html"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://guide.ahmadhilal-design.fr/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://guide.ahmadhilal-design.fr/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://guide.ahmadhilal-design.fr/services.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://guide.ahmadhilal-design.fr/services.html?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://guide.ahmadhilal-design.fr/services.html"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
 </urlset>
